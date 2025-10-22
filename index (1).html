@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вейп Симулятор</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <!-- Главный экран -->
+    <div id="mainScreen" class="screen active">
+        <!-- Левый индикатор затяжки -->
+        <div class="left-panel">
+            <div class="indicator">
+                <div class="indicator-fill" id="indicatorFill"></div>
+            </div>
+        </div>
+
+        <!-- Canvas для пара -->
+        <canvas id="smokeCanvas"></canvas>
+
+        <!-- Центральная область с вейпом -->
+        <div class="center-area">
+            <div class="vape-device" id="vapeDevice">
+                <div class="vape-body"></div>
+                <div class="vape-tip"></div>
+            </div>
+        </div>
+
+        <!-- Нижняя панель -->
+        <div class="bottom-panel">
+            <button id="shopBtn" class="shop-btn">🛍️ Магазин</button>
+        </div>
+    </div>
+
+    <!-- Экран магазина -->
+    <div id="shopScreen" class="screen">
+        <div class="shop-header">
+            <button id="backBtn" class="back-btn">← Назад</button>
+            <h2>Выбери вейп</h2>
+        </div>
+
+        <div class="carousel-container">
+            <div id="carousel" class="carousel">
+                <!-- Карточки вейпов будут добавлены через JavaScript -->
+            </div>
+            <div id="carouselDots" class="carousel-dots">
+                <!-- Точки индикации будут добавлены через JavaScript -->
+            </div>
+        </div>
+
+        <div class="select-container">
+            <button id="selectBtn" class="select-btn">Выбрать</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
